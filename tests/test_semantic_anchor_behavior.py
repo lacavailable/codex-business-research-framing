@@ -44,8 +44,8 @@ def test_relation_object_substitution_is_flagged():
             }
         ],
     )
-    assert "missing_required_anchor" in types(result)
-    assert "forbidden_semantic_drift" in types(result)
+    assert "missing_protected_proposition" in types(result)
+    assert "registered_forbidden_substitution" in types(result)
 
 
 def test_plausible_narrative_glue_is_flagged_when_registered():
@@ -58,7 +58,7 @@ def test_plausible_narrative_glue_is_flagged_when_registered():
             }
         ],
     )
-    assert "forbidden_semantic_drift" in types(result)
+    assert "registered_forbidden_substitution" in types(result)
 
 
 def test_singular_result_cannot_become_repeated_evidence():
@@ -75,7 +75,7 @@ def test_singular_result_cannot_become_repeated_evidence():
             {"value": "20", "classification": "supplied_value", "supported": True}
         ],
     )
-    assert "singular_to_plural_drift" in types(result)
+    assert "singular_to_plural_shift" in types(result)
 
 
 def test_technical_representation_does_not_become_business_question():
@@ -114,7 +114,7 @@ def test_unsupported_empirical_number_is_distinguished():
             {"value": "18%", "classification": "empirical_claim", "supported": False}
         ],
     )
-    assert types(result) == {"unsupported_empirical_fact"}
+    assert types(result) == {"unsupported_empirical_number"}
 
 
 def test_transparent_arithmetic_is_not_an_empirical_fact():
@@ -149,11 +149,11 @@ def test_om_is_or_transfer_scenarios_pass_without_extra_story():
 
 
 def test_public_kernel_contains_old_failure_constraints_without_private_terms():
-    text = (SKILL / "references" / "manuscript-writing-kernel.md").read_text(
+    text = (SKILL / "references" / "minimal-fidelity-edit.md").read_text(
         encoding="utf-8"
     )
-    assert "outside a template is not a path outside a displayed slate" in text
-    assert "integer-solution validity" in text
+    assert "outside a physical configuration is not a path outside a displayed offer" in text
+    assert "integer-validity" in text
     forbidden = ("exact-sku", "qc-a3", "mccm", "quick-commerce")
     assert not [term for term in forbidden if term in text.casefold()]
 

@@ -53,7 +53,7 @@ Preserve these keys for v1 briefs:
 
 ## Presentation order
 
-For ordinary Markdown, put the requested usable deliverable first. Add only a material fidelity warning, essential evidence gap, or principal boundary that the reader needs.
+For ordinary Markdown, return only the requested usable deliverable unless the user requests an audit. Preserve correct supplied wording; do not expose anchors, edit records, gates, or audit scaffolding. Add a warning only when a material unresolved defect prevents a faithful deliverable.
 
 For an explicitly requested full audit, use this order:
 

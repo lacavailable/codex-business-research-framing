@@ -17,11 +17,7 @@ Choose the requested deliverable before choosing depth.
 
 ## Lightweight writing path
 
-1. Build the invisible clause-level anchors defined in [semantic-anchor-contract.md](references/semantic-anchor-contract.md).
-2. Draft only from those anchors.
-3. Preserve each anchor's subject, relation, object, timing, scope, and provenance.
-4. Establish the business problem before any technical contribution.
-5. Trace every visible sentence back to at least one anchor, then delete unsupported glue and repeated conclusions.
+Use [minimal-fidelity-edit.md](references/minimal-fidelity-edit.md) for new manuscript prose and passage revision. Retain natural wording first, repair only material defects, and return only the requested prose unless an audit is requested.
 
 Never use `not_supplied` material to make a story more vivid. Do not turn a formulation property, integer-solution validity, solver result, proof, or compiler into the managerial research question.
 
@@ -42,6 +38,7 @@ Never use `not_supplied` material to make a story more vivid. Do not turn a form
 - Load [introduction-architecture.md](references/introduction-architecture.md) only for introduction-focused work.
 - Load [managerial-implications.md](references/managerial-implications.md) only for implication-focused work.
 - Load [or-computational-contribution.md](references/or-computational-contribution.md) for formulations, algorithms, bounds, certificates, compilers, or solver results.
+- Load [semantic-anchor-contract.md](references/semantic-anchor-contract.md) only when an explicit structured proposition audit is requested; ordinary writing uses only the minimal editor reference.
 - Consult [rule-registry.yaml](references/rule-registry.yaml) only when applying a literature-derived rule; use [source-to-rule-matrix.md](references/source-to-rule-matrix.md) only when traceability is requested.
 - Use [evaluation-rubric.md](references/evaluation-rubric.md) only to evaluate an output.
 

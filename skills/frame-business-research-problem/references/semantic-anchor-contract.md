@@ -1,6 +1,6 @@
-# Semantic Anchor Contract
+# Protected Proposition Contract
 
-Build anchors invisibly before drafting fragile prose. Each anchor contains:
+Use a small internal record only for propositions that could materially drift. Each record contains:
 
 - `source_id`: stable identifier for the supplied clause;
 - `subject`: actor or object that owns the claim;
@@ -8,15 +8,16 @@ Build anchors invisibly before drafting fragile prose. Each anchor contains:
 - `object`: exact referent of the relation;
 - `timing`: when the relation holds or becomes known;
 - `scope`: singular/plural, local/general, conditional/universal, model/empirical;
+- `causal_strength`: descriptive, associative, conditional, or causal;
 - `provenance`: `explicitly_supplied`, `logically_implied`, `not_supplied`, or `contradicted`;
-- `allowed_paraphrases`: wording changes that retain the complete proposition;
-- `forbidden_drift`: likely subject, object, scope, timing, or causal substitutions.
+- optional `fragile_modifier`;
+- optional `forbidden_substitution`.
 
 ## Admission rule
 
 Use `explicitly_supplied` for directly stated propositions and `logically_implied` only for propositions that necessarily follow from supplied definitions or mathematics. Common practice and plausible narrative are `not_supplied`.
 
-Every visible factual or mechanistic clause must trace to an admitted anchor. A clause with `not_supplied` provenance may appear only as an explicit missing input, conditional application, or boundary; it cannot supply narrative glue.
+Every final factual or mechanistic clause must preserve a complete admitted proposition. A clause with `not_supplied` provenance may appear only as a missing input, conditional application, or boundary; it cannot supply narrative glue.
 
 ## Verification rule
 
@@ -28,5 +29,7 @@ Check the complete proposition, not keyword overlap:
 4. Did one case become repeated or general evidence?
 5. Did possibility become demonstration or causation?
 6. Did a model result become an empirical or managerial outcome?
+7. Did a modifier move to a different referent?
+8. Did the edit add a substantive actor, object, decision, policy, process, or outcome?
 
-The deterministic preflight script can flag registered phrases, scopes, numbers, and technical-question terms. It is a review signal, not authoritative semantic validation.
+Do not create abstraction categories, sentence-plan slots, or reasoning prose. The deterministic preflight provides review signals only; deterministic signals do not prove semantic equivalence.
