@@ -82,7 +82,7 @@ def aggregate(private_dir: Path) -> dict:
     return {
         "schema_version": "1.0",
         "privacy": "aggregate_public_safe",
-        "authoritative_calls": load(private_dir / "call-manifest.json")[
+        "authoritative_calls": load(private_dir / "execution-summary.json")[
             "authoritative_calls"
         ],
         "development": dev,

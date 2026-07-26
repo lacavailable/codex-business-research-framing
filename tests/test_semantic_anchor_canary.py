@@ -64,3 +64,23 @@ def test_aggregator_decodes_blinded_winner():
     key = {"pairs": {"F1": {"A": "baseline", "B": "candidate"}}}
     assert module.winner("F1", {"preference": "B_better"}, key) == "candidate"
     assert module.winner("F1", {"preference": "tie"}, key) == "tie"
+
+
+def test_aggregator_reads_immutable_manifest_separately_from_execution():
+    source = (
+        ROOT / "tools" / "evaluate_semantic_anchor_canary.py"
+    ).read_text(encoding="utf-8")
+    assert 'load(private_dir / "execution-summary.json")' in source
+
+
+def test_public_failed_result_is_internally_consistent():
+    result = json.loads((CANARY / "results.json").read_text(encoding="utf-8"))
+    final = result["final"]
+    assert final["candidate_wins"] == 3
+    assert final["baseline_wins"] == 2
+    assert final["ties"] == 1
+    assert final["net_wins"] == 1
+    assert final["candidate_unique_material_fidelity_defects"] == 0
+    assert result["all_gates_passed"] is False
+    assert result["local_application_ready"] is False
+    assert not all(result["gates"].values())
