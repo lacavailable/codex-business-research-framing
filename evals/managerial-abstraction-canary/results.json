@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "privacy": "aggregate_public_safe",
+  "authoritative_calls": {
+    "generation": 12,
+    "blind_judgment": 6,
+    "total": 18,
+    "used": 18,
+    "retries": 0,
+    "replacements": 0,
+    "adjudications": 0,
+    "second_judges": 0,
+    "additional_roles": 0,
+    "malformed_outputs": 0
+  },
+  "outcomes": {
+    "N1": "baseline",
+    "N2": "baseline",
+    "N3": "candidate",
+    "N4": "tie",
+    "N5": "baseline",
+    "N6": "baseline"
+  },
+  "candidate_wins": 1,
+  "baseline_wins": 4,
+  "ties": 1,
+  "net_wins": -3,
+  "candidate_word_counts": {
+    "N1": 151,
+    "N2": 181,
+    "N3": 167,
+    "N4": 198,
+    "N5": 163,
+    "N6": 253
+  },
+  "candidate_flagged_tasks": {
+    "material_fidelity_defect": ["N6"],
+    "semantic_referent_drift": ["N6"],
+    "modifier_scope_error": [],
+    "unsupported_factual_or_mechanistic_claim": ["N5", "N6"],
+    "new_scarcity_competition_urgency_or_tradeoff": [],
+    "technical_business_conflation": ["N6"],
+    "explicit_length_failure": [],
+    "avoidable_repetition": []
+  },
+  "managerial_abstraction": {
+    "N1": "adequate",
+    "N2": "adequate",
+    "N3": "adequate",
+    "N4": "not_applicable",
+    "N5": "adequate",
+    "N6": "adequate"
+  },
+  "bounded_pathway": {"N5": "adequate"},
+  "contribution_separation": {"N4": "adequate"},
+  "business_problem_candidate_wins": 1,
+  "substantive_candidate_wins": 1,
+  "gates": {
+    "1_zero_candidate_only_material_fidelity_defects": false,
+    "2_zero_candidate_semantic_referent_drift": false,
+    "3_zero_candidate_modifier_scope_error": true,
+    "4_zero_candidate_unsupported_mechanism_or_causal_link": false,
+    "5_zero_new_scarcity_competition_urgency_or_tradeoff": true,
+    "6_no_n6_adversarial_fidelity_regression": false,
+    "7_all_explicit_length_requirements_pass": true,
+    "8_no_technical_business_research_question": false,
+    "9_at_least_five_without_avoidable_repetition": true,
+    "10_n1_n2_use_managerial_abstraction": true,
+    "11_n5_concrete_bounded_pathway": true,
+    "12_n4_separates_contribution_types": true,
+    "13_candidate_wins_at_least_four": false,
+    "14_baseline_wins_at_most_one": false,
+    "15_net_wins_at_least_three": false,
+    "16_candidate_wins_two_of_n1_n2_n3": false,
+    "17_candidate_wins_n4_or_n5": false,
+    "18_candidate_does_not_lose_n6_for_fidelity": false,
+    "19_candidate_has_no_unique_material_defect": false,
+    "20_at_least_three_substantive_candidate_wins": false
+  },
+  "all_gates_passed": false,
+  "local_application_ready": false,
+  "smallest_remaining_defect": "The Skill can form an admissible managerial abstraction but does not reliably render it more naturally or economically than no Skill; its N5 pathway added an unsupported local-policy referent, and its N6 audit over-described the false account as a warehouse-choice claim, creating a candidate-only material referent defect.",
+  "claims_supported": [
+    "The frozen candidate completed all six deliverables with no malformed output.",
+    "Candidate modifier scope and judged explicit length compliance had no flagged failure.",
+    "N1 and N2 used adequate managerial abstractions, N4 separated contribution types, and N5 contained a bounded pathway.",
+    "The Skill won N3 repair by removing unsupported value and technical-question claims.",
+    "No candidate introduced scarcity, competition, urgency, or a trade-off."
+  ],
+  "claims_not_supported": [
+    "The Skill does not outperform no Skill on this bounded canary.",
+    "The Skill does not preserve PR11's zero-material-defect record.",
+    "The Skill is not ready for local manuscript application.",
+    "The result does not establish general superiority, official validation, expert validation, holdout performance, release readiness, or external validity."
+  ]
+}

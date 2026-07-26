@@ -90,3 +90,16 @@ def test_public_metadata_contains_no_private_manuscript_terms_or_paths():
         "c:\\users",
     )
     assert not [term for term in forbidden if term in text]
+
+
+def test_public_failed_result_is_candid_and_internally_consistent():
+    result = json.loads((CANARY / "results.json").read_text(encoding="utf-8"))
+    assert result["authoritative_calls"]["used"] == 18
+    assert result["candidate_wins"] == 1
+    assert result["baseline_wins"] == 4
+    assert result["ties"] == 1
+    assert result["net_wins"] == -3
+    assert result["candidate_flagged_tasks"]["material_fidelity_defect"] == ["N6"]
+    assert result["all_gates_passed"] is False
+    assert result["local_application_ready"] is False
+    assert not all(result["gates"].values())
