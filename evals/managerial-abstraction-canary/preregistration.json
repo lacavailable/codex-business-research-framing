@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "status": "prepared_for_freeze_before_authoritative_calls",
+  "status": "protocol_frozen_before_authoritative_calls",
   "purpose": "Test whether one managerial-abstraction Skill candidate outperforms the same model without a Skill on six fresh local manuscript-grounded development tasks while preserving PR11 fidelity.",
   "scope": {
     "development_only": true,
@@ -12,8 +12,8 @@
   },
   "candidate": {
     "starting_commit": "17f82b6bf4092eb11ce5fc9d4dceec60ca98a1f6",
-    "skill_commit": "TO_BE_FROZEN",
-    "skill_tree_sha256": "TO_BE_FROZEN"
+    "skill_commit": "5ad1ef51ba04075ca5dc435c39f9377a8a3309d2",
+    "skill_tree_sha256": "b6efac9afcdf483b096090114dd0d0aa53f65ccbdb2989a66543795794fe30b5"
   },
   "models": {
     "generation": {"name": "gpt-5.6-terra", "reasoning": "high"},
