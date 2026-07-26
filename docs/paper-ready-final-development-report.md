@@ -6,9 +6,9 @@ This report is public-safe. It contains no manuscript excerpts, raw prompts, raw
 
 2. **Manuscript snapshot hashes.** Source: `3c1914d684ed348f389f97fca6c7a93bf824d8419ab1895cfc6ba82d78e12c66`; PDF: `6b742fd71bb31ffc6465760361a5940c6e67dd54576d428394b5dccdf721a40d`; bibliography: `98774b7838a41469808bfc53b4e7c75c8bf142d03b6b42b9c8733f3211bf427f`; private invariant ledger: `9a6418cd1c02394ae5d2045e6f98f6da99dd996e2705aaee48dd2d19ab4d1318`.
 
-3. **Branch URL.** Local branch `skill-v0.3-paper-ready-final` was created from `main@c7a6e0245f682fc0f8609a69e546d7cb39f35e49`. Remote publication is pending because the desktop Git write approval was unavailable after the usage limit was reached.
+3. **Branch URL.** [`skill-v0.3-paper-ready-final`](https://github.com/lacavailable/codex-business-research-framing/tree/skill-v0.3-paper-ready-final) was created from `main@c7a6e0245f682fc0f8609a69e546d7cb39f35e49`.
 
-4. **PR URL.** Not yet created for the same approval-limit reason. The required title remains `Final paper-ready business-framing Skill`, and the PR must be draft because the canary failed.
+4. **PR URL.** Draft PR [#10, Final paper-ready business-framing Skill](https://github.com/lacavailable/codex-business-research-framing/pull/10). It remains draft because the canary failed.
 
 5. **Exact final Skill files changed.** `SKILL.md`; `references/adaptive-output.md`; `contribution-types.md`; `is-framing.md`; `layered-decision-framing.md`; `managerial-problem-constructor.md`; `managerial-value-pathway.md`; `om-framing.md`; `or-computational-contribution.md`; `or-framing.md`; `original-examples.md`; `output-contracts.md`; `response-profiles.md`; `setting-construction.md`; and `supplied-semantics.md`.
 
@@ -30,7 +30,7 @@ This report is public-safe. It contains no manuscript excerpts, raw prompts, raw
 
 14. **Deterministic tests.** `73 passed`. Official Skill validation, package verification, clean installation, repository audit, copyright/privacy audit, link audit, and the existing 42-case benchmark artifact validation passed.
 
-15. **CI status.** Local equivalents passed. GitHub Python 3.11 and 3.12 checks are pending because the branch could not yet be pushed.
+15. **CI status.** GitHub deterministic validation passed on Python 3.11 and 3.12 for both the push and pull-request runs.
 
 16. **Model calls.** Planned: 18. Used: exactly 18—12 generations and six blind judgments. Retries, replacements, adjudications, additional roles, and malformed outputs: zero.
 
@@ -81,4 +81,4 @@ This report is public-safe. It contains no manuscript excerpts, raw prompts, raw
 
 35. **Decision.** `paper_application_ready=false`. Gates 4, 11, 21, 22, 23, 24, and 26 failed. The smallest remaining product defect is semantic-referent drift during compact business-problem paraphrase.
 
-36. **Exact next step.** Preserve this failed bounded result, publish the branch as a draft PR when Git approval is available, and do not rewrite the manuscript with this Skill. If work later resumes, address only clause-level semantic-referent preservation before any newly authorized evaluation; do not reopen this frozen canary or spend unapproved calls.
+36. **Exact next step.** Preserve this failed bounded result and keep PR #10 draft and unmerged. Do not rewrite the manuscript with this Skill. If work later resumes, address only clause-level semantic-referent preservation before any newly authorized evaluation; do not reopen this frozen canary or spend unapproved calls.
