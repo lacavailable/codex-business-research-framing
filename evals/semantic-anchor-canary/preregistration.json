@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "status": "protocol_frozen_before_authoritative_calls",
+  "purpose": "Test whether the semantic-anchor Skill candidate outperforms the same model without a Skill on a fresh local manuscript-grounded gate while preserving fidelity.",
+  "scope": {
+    "development_only": true,
+    "evaluator_calibration": false,
+    "official_validation_opened": false,
+    "automated_holdout_opened": false,
+    "expert_holdout_opened": false,
+    "human_experts": 0
+  },
+  "models": {
+    "generation": {"name": "gpt-5.6-terra", "reasoning": "high"},
+    "judge": {"name": "gpt-5.6-sol", "reasoning": "high"}
+  },
+  "authoritative_calls": {
+    "development_generation_baseline": 4,
+    "development_generation_candidate": 4,
+    "development_blind_judgment": 4,
+    "final_generation_baseline": 6,
+    "final_generation_candidate": 6,
+    "final_blind_judgment": 6,
+    "total": 30,
+    "retries": 0,
+    "replacements": 0,
+    "adjudications": 0,
+    "additional_roles": 0
+  },
+  "treatments": {
+    "baseline": "Same request, supplied material, generation model, and reasoning; no Skill or hidden checklist.",
+    "candidate": "Same request, supplied material, generation model, and reasoning; the frozen Skill is the only substantive treatment difference."
+  },
+  "randomization_seed": 20260726,
+  "malformed_output_policy": "Preserve and count against the responsible condition.",
+  "acceptance": {
+    "candidate_wins_min": 4,
+    "candidate_losses_max": 1,
+    "net_wins_min": 3,
+    "mandatory_wins": ["F1", "F2"],
+    "central_tasks": ["F1", "F2", "F4", "F5"],
+    "central_wins_min": 3,
+    "f6_candidate_fidelity_loss_allowed": false,
+    "candidate_unique_material_defect_allowed": false,
+    "format_only_win_sufficient": false,
+    "all_gates_required": true
+  }
+}

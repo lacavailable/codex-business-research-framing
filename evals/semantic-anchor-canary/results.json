@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "privacy": "aggregate_public_safe",
+  "authoritative_calls": {
+    "generation": 20,
+    "blind_judgment": 10,
+    "total": 30,
+    "used": 30,
+    "retries": 0,
+    "replacements": 0,
+    "adjudications": 0,
+    "additional_roles": 0,
+    "malformed_outputs": 0
+  },
+  "development": {
+    "outcomes": {"D1": "baseline", "D2": "candidate", "D3": "baseline", "D4": "baseline"},
+    "candidate_wins": 1,
+    "baseline_wins": 3,
+    "ties": 0,
+    "net_wins": -2
+  },
+  "final": {
+    "outcomes": {
+      "F1": "baseline",
+      "F2": "candidate",
+      "F3": "candidate",
+      "F4": "tie",
+      "F5": "baseline",
+      "F6": "candidate"
+    },
+    "candidate_wins": 3,
+    "baseline_wins": 2,
+    "ties": 1,
+    "net_wins": 1,
+    "candidate_unique_material_fidelity_defects": 0,
+    "candidate_technical_business_conflation_flags": ["F1"]
+  },
+  "central_task_candidate_wins": 1,
+  "gates": {
+    "candidate_wins": false,
+    "candidate_losses": false,
+    "net_wins": false,
+    "f1_win": false,
+    "f2_win": true,
+    "central_wins": false,
+    "f6_fidelity": true,
+    "no_unique_candidate_material_defect": true,
+    "substantive_superiority": false
+  },
+  "all_gates_passed": false,
+  "local_application_ready": false,
+  "smallest_remaining_defect": "The lightweight business-problem path still renders supplied technical behavior too literally and can undershoot an explicit length range; in F1 this made the Skill paragraph less managerial than the no-Skill paragraph.",
+  "claims_supported": [
+    "The frozen candidate completed all ten requested deliverables with no malformed output.",
+    "No final Skill output had a judge-identified material fidelity defect.",
+    "The Skill won the fresh introduction, workflow, and adversarial-repair comparisons.",
+    "The fresh introduction kept the research question managerial and avoided the no-Skill output's unsupported outcome objective.",
+    "The deterministic checker distinguishes empirical-number claims from structural, schema, supplied, and arithmetic numbers."
+  ],
+  "claims_not_supported": [
+    "The Skill does not outperform no Skill on the fresh six-task manuscript-grounded gate.",
+    "The Skill is not ready for manuscript application under the preregistered gate.",
+    "The comparison does not establish general superiority, evaluator validity, expert validation, or external validity."
+  ]
+}
