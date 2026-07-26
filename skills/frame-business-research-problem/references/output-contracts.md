@@ -1,6 +1,6 @@
 # Output Contracts
 
-Use the shared envelope in [business-brief-schema.md](business-brief-schema.md) for every mode. New work uses version `2.0`; version `1.0` briefs retain the original contracts listed at the end.
+Use the shared envelope in [business-brief-schema.md](business-brief-schema.md) only when the user requests machine-readable or complete structured output. For ordinary prose, return the requested usable deliverable first. New structured work uses version `2.0`; version `1.0` briefs retain the original contracts listed at the end.
 
 ## Version 2.0 contracts
 
@@ -53,7 +53,9 @@ Preserve these keys for v1 briefs:
 
 ## Presentation order
 
-When emitting Markdown, use this order:
+For ordinary Markdown, put the requested usable deliverable first. Add only a material fidelity warning, essential evidence gap, or principal boundary that the reader needs.
+
+For an explicitly requested full audit, use this order:
 
 1. Input readiness and eligibility.
 2. Diagnosis or business brief.

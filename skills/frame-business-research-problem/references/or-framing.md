@@ -2,6 +2,8 @@
 
 Use this playbook for formulations, algorithms, bounds, decomposition, and computational decision support.
 
+Apply [or-computational-contribution.md](or-computational-contribution.md) for detailed claim-scope safeguards.
+
 ## Formulation semantics
 
 Map every important decision variable to an actionable choice. Translate the objective with its units, horizon, and risk treatment. Describe the feasible region through operational rules, not merely equation names. Keep state, auxiliary, and linearization variables distinct from managerial decisions.

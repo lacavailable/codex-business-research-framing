@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "development": [
+    {"id": "D1", "description": "Synthetic compact business-problem paragraph with a fragile relation referent."},
+    {"id": "D2", "description": "Synthetic introduction opening requiring business/technical separation."},
+    {"id": "D3", "description": "Synthetic OR managerial implication with bounded computational evidence."},
+    {"id": "D4", "description": "Synthetic IS governance repair with actor, timing, and causal traps."}
+  ],
+  "final": [
+    {"id": "F1", "description": "Fresh manuscript-grounded central business-problem paragraph."},
+    {"id": "F2", "description": "Fresh manuscript-grounded introduction opening and managerial research question."},
+    {"id": "F3", "description": "Fresh manuscript-grounded business workflow and timing explanation."},
+    {"id": "F4", "description": "Fresh manuscript-grounded contribution paragraph with contribution-type separation."},
+    {"id": "F5", "description": "Fresh manuscript-grounded bounded managerial interpretation."},
+    {"id": "F6", "description": "Fresh manuscript-grounded adversarial fidelity audit and repair."}
+  ]
+}
