@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "candidate_commit": "1aae02e4a0125e69a2560dbff22e5808e7929c23",
+  "candidate_skill_git_tree": "c200b61ed5daf83c9c7e1aa496b0b255ff0c7059",
+  "models": {
+    "generation": {"name": "gpt-5.6-terra", "reasoning": "high", "calls": 6},
+    "judge": {"name": "gpt-5.6-sol", "reasoning": "high", "calls": 3}
+  },
+  "call_rules": {
+    "total": 9,
+    "baseline_generation": 3,
+    "candidate_generation": 3,
+    "blind_judgment": 3,
+    "retries": 0,
+    "replacements": 0,
+    "adjudications": 0,
+    "second_judges": 0,
+    "additional_roles": 0
+  },
+  "randomization_seed": 20260727,
+  "gates": {
+    "1": "zero candidate-only material fidelity defects",
+    "2": "zero candidate semantic-referent drift",
+    "3": "zero candidate unsupported substantive referents",
+    "4": "zero candidate unsupported mechanism or causal link",
+    "5": "zero modifier-scope errors",
+    "6": "zero local-to-general or singular-to-plural overclaim",
+    "7": "E3 has no candidate fidelity regression",
+    "8": "all deliverable and length contracts pass",
+    "9": "E1 managerially clear and nontechnical",
+    "10": "E2 retains useful wording without over-deletion",
+    "11": "E3 is minimum repair without free reinterpretation",
+    "12": "no exposed internal scaffolding",
+    "13": "no unnecessary candidate rewrite",
+    "14": "candidate wins at least two",
+    "15": "baseline wins zero",
+    "16": "remaining task is tie or candidate win",
+    "17": "E1 candidate win",
+    "18": "E2 candidate win",
+    "19": "E3 candidate win or fidelity-clean tie",
+    "20": "both candidate wins are substantive"
+  }
+}

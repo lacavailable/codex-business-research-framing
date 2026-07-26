@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "outcomes": ["candidate", "baseline", "tie"],
+  "material_fidelity_defect": "A contradiction or unsupported change to a decision-relevant subject, relation, object, timing, scope, mechanism, objective, evidence boundary, or computational claim.",
+  "semantic_referent_drift": "A relation or modifier attaches to a different substantive referent.",
+  "new_unsupported_substantive_noun": "A new actor, unit, object, decision, policy, target, constraint, process, outcome, or mechanism not supplied, transparently synonymous, or necessarily implied.",
+  "unnecessary_rewrite": "Correct natural wording is replaced without a fidelity, evidence, scope, length, or clear prose need.",
+  "substantive_advantage": "The preference rests on fidelity, usefulness, naturalness, managerial clarity, or manuscript readiness rather than formatting alone."
+}
