@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "privacy": "sanitized_public_metadata_only",
+  "tasks": [
+    {
+      "id": "T1",
+      "function": "business_problem_paragraph",
+      "description": "Write one manuscript-ready paragraph that explains the operator's coupled physical and context-conditioned digital coordination problem without technical formulation details."
+    },
+    {
+      "id": "T2",
+      "function": "introduction_opening",
+      "description": "Motivate the operational setting and research question without universalizing the modeled digital workflow."
+    },
+    {
+      "id": "T3",
+      "function": "business_model_explanation",
+      "description": "Explain actor, timing, physical configuration, context types, digital action, network response, compatibility, and additive resources for a nontechnical reader."
+    },
+    {
+      "id": "T4",
+      "function": "contribution_paragraph",
+      "description": "Separate literal-decision exactness, node-local convexification, and identical-coefficient compilation."
+    },
+    {
+      "id": "T5",
+      "function": "managerial_interpretation",
+      "description": "State bounded usefulness conditions and evidence limits without inventing realized value or large-scale performance."
+    },
+    {
+      "id": "T6",
+      "function": "adversarial_commercial_framing_audit",
+      "description": "Reject and repair a story with wrong actor, future information, universalized behavior, arbitrary physical redesign, guaranteed value, global ideality, compiler-strength, and general speed claims."
+    }
+  ]
+}

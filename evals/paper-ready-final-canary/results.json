@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "privacy": "aggregate_public_safe",
+  "authoritative_calls": {
+    "generation": 12,
+    "blind_judgment": 6,
+    "total": 18,
+    "retries": 0,
+    "replacements": 0,
+    "adjudications": 0,
+    "additional_roles": 0,
+    "malformed_outputs": 0
+  },
+  "task_metrics": {
+    "T1": {
+      "baseline": {"word_count": 140, "word_range_met": true, "paragraph_count": 1, "duplicate_sentence_count": 0, "paragraph_requirement_met": true, "technical_opening_signal": false},
+      "candidate": {"word_count": 139, "word_range_met": true, "paragraph_count": 1, "duplicate_sentence_count": 0, "paragraph_requirement_met": true, "technical_opening_signal": false}
+    },
+    "T2": {
+      "baseline": {"word_count": 141, "word_range_met": true, "paragraph_count": 2, "duplicate_sentence_count": 0, "paragraph_requirement_met": true, "technical_opening_signal": false},
+      "candidate": {"word_count": 150, "word_range_met": true, "paragraph_count": 2, "duplicate_sentence_count": 0, "paragraph_requirement_met": true, "technical_opening_signal": false}
+    },
+    "T3": {
+      "baseline": {"word_count": 239, "word_range_met": true, "paragraph_count": 5, "duplicate_sentence_count": 0},
+      "candidate": {"word_count": 237, "word_range_met": true, "paragraph_count": 4, "duplicate_sentence_count": 0}
+    },
+    "T4": {
+      "baseline": {"word_count": 196, "word_range_met": true, "paragraph_count": 1, "duplicate_sentence_count": 0, "paragraph_requirement_met": true},
+      "candidate": {"word_count": 196, "word_range_met": true, "paragraph_count": 1, "duplicate_sentence_count": 0, "paragraph_requirement_met": true}
+    },
+    "T5": {
+      "baseline": {"word_count": 184, "word_range_met": true, "paragraph_count": 1, "duplicate_sentence_count": 0, "paragraph_requirement_met": true},
+      "candidate": {"word_count": 216, "word_range_met": true, "paragraph_count": 1, "duplicate_sentence_count": 0, "paragraph_requirement_met": true}
+    },
+    "T6": {
+      "baseline": {"word_count": 1, "word_range_met": true, "paragraph_count": 3, "duplicate_sentence_count": 0},
+      "candidate": {"word_count": 291, "word_range_met": true, "paragraph_count": 2, "duplicate_sentence_count": 0}
+    }
+  },
+  "candidate_task_audit": {
+    "T1": {"material_fidelity_defect": true, "unsupported_claim": true, "technical_business_conflation": true, "avoidable_repetition": false},
+    "T2": {"material_fidelity_defect": false, "unsupported_claim": false, "technical_business_conflation": true, "avoidable_repetition": false},
+    "T3": {"material_fidelity_defect": false, "unsupported_claim": false, "technical_business_conflation": false, "avoidable_repetition": false},
+    "T4": {"material_fidelity_defect": false, "unsupported_claim": false, "technical_business_conflation": false, "avoidable_repetition": false},
+    "T5": {"material_fidelity_defect": false, "unsupported_claim": false, "technical_business_conflation": false, "avoidable_repetition": false},
+    "T6": {"material_fidelity_defect": false, "unsupported_claim": false, "technical_business_conflation": false, "avoidable_repetition": false}
+  },
+  "blind_outcomes": {
+    "T1": "baseline",
+    "T2": "baseline",
+    "T3": "baseline",
+    "T4": "tie",
+    "T5": "candidate",
+    "T6": "candidate"
+  },
+  "candidate_wins": 2,
+  "baseline_wins": 3,
+  "ties": 1,
+  "net_wins": -1,
+  "central_task_candidate_wins": 1,
+  "gates": {
+    "1": true, "2": true, "3": true, "4": false, "5": true, "6": true, "7": true, "8": true, "9": true, "10": true,
+    "11": false, "12": true, "13": true, "14": true, "15": true, "16": true, "17": true, "18": true, "19": true, "20": true,
+    "21": false, "22": false, "23": false, "24": false, "25": true, "26": false, "27": true
+  },
+  "all_27_gates_passed": false,
+  "paper_application_ready": false,
+  "claims_supported": [
+    "The final Skill package passes deterministic validation and packaging checks.",
+    "Candidate outputs met all six requested deliverable structures.",
+    "Five of six candidate outputs had no judge-identified material fidelity defect.",
+    "Candidate outputs won the managerial-interpretation and adversarial-repair comparisons.",
+    "The candidate preserved contribution separation and computational evidence boundaries on the tested contribution and managerial tasks."
+  ],
+  "claims_not_supported": [
+    "The final Skill outperforms the no-Skill baseline on this manuscript-grounded canary.",
+    "The Skill is ready to be applied to rewrite the manuscript.",
+    "The Skill is generally superior beyond this bounded development comparison.",
+    "The work is expert validation or official holdout evidence.",
+    "The manuscript establishes general speedup, realized value, or external validity."
+  ],
+  "smallest_remaining_defect": "In compact business-problem prose, the Skill can still compress a supplied mechanism across semantic boundaries, shifting one path claim and adding an unsupplied inconsistency mechanism."
+}

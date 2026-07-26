@@ -2,6 +2,10 @@
 
 Use this playbook for platforms, algorithms, digital intermediaries, information design, and strategic users.
 
+## Narrative sequence
+
+Build visible framing as: digital phenomenon → platform, firm, organization, or user decision → information or incentive tension → design or governance mechanism → behavioral response → organizational or societal outcome → research question. Keep private type, observable signal, inferred score, and verified fact separate.
+
 ## Information and signals
 
 Distinguish private type, observable action, noisy signal, inferred score, and verified fact. Place each on the decision timeline. Never let a screening or moderation policy condition on information the platform cannot observe at that point.

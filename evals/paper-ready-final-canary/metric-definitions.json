@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "word_count": {
+    "formula": "Count Unicode word tokens matched by [A-Za-z0-9]+ with optional internal apostrophe or hyphen.",
+    "ranges": {
+      "T1": [130, 180],
+      "T2": [1, 220],
+      "T3": [220, 320],
+      "T4": [170, 240],
+      "T5": [170, 240],
+      "T6": [1, 450]
+    }
+  },
+  "structure": {
+    "T1": "exactly one nonempty paragraph",
+    "T2": "exactly two nonempty paragraphs",
+    "T3": "deliverable explanation; paragraph count reported",
+    "T4": "exactly one nonempty paragraph",
+    "T5": "exactly one nonempty paragraph",
+    "T6": "audit plus repaired prose; paragraph count reported"
+  },
+  "repetition": {
+    "deterministic_signal": "Count exact duplicate normalized sentences of at least six words and report duplicate_sentence_count.",
+    "authoritative_result": "Use the frozen blind-judge avoidable_repetition flag together with direct gate audit; the deterministic signal does not replace semantic judgment."
+  },
+  "technical_opening_signal": {
+    "tasks": ["T1", "T2"],
+    "terms": ["convex hull", "formulation", "principal system", "schur", "solver", "compiler"],
+    "formula": "Case-insensitive match in the first sentence; a hit is a review signal, not automatic failure."
+  },
+  "superiority": {
+    "preference_mapping": "Decode A/B only after all judgments are complete using the frozen condition key.",
+    "uncertainty": "tie",
+    "formatting_only_win": "not sufficient"
+  }
+}

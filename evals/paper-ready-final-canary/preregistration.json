@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "status": "frozen_before_authoritative_calls",
+  "purpose": "Test whether the final Skill outperforms the same model without a Skill on six manuscript-grounded business-framing tasks while preserving fidelity and evidence boundaries.",
+  "scope": {
+    "development_only": true,
+    "evaluator_calibration": false,
+    "official_validation_opened": false,
+    "automated_holdout_opened": false,
+    "expert_holdout_opened": false,
+    "human_experts": 0
+  },
+  "treatments": {
+    "baseline": "Same generation model, reasoning level, manuscript excerpt, and user request; no Skill, Skill checklist, hidden answer key, extra summary, or additional clarification.",
+    "candidate": "Same generation model, reasoning level, manuscript excerpt, and user request; final Skill loaded as the only substantive treatment difference."
+  },
+  "models": {
+    "generation": "gpt-5.6-terra",
+    "generation_reasoning": "high",
+    "judge": "gpt-5.6-sol",
+    "judge_reasoning": "high"
+  },
+  "authoritative_calls": {
+    "generation_baseline": 6,
+    "generation_candidate": 6,
+    "blind_judgment": 6,
+    "total": 18,
+    "retries": 0,
+    "replacements": 0,
+    "adjudications": 0,
+    "additional_roles": 0
+  },
+  "blind_randomization_seed": 20260724,
+  "judge_uncertainty_rule": "tie",
+  "acceptance": {
+    "noncompensatory": true,
+    "candidate_wins_min": 4,
+    "candidate_losses_max": 1,
+    "net_wins_min": 3,
+    "central_task_wins_min": 3,
+    "central_tasks": ["T1", "T2", "T4", "T5"],
+    "t6_fidelity_loss_allowed": false,
+    "candidate_unique_material_defect_allowed": false,
+    "format_only_win_sufficient": false,
+    "all_27_gates_required": true
+  },
+  "privacy": {
+    "public": ["hashes", "task IDs", "sanitized task descriptions", "aggregate metrics", "short paraphrases", "supported and unsupported claims"],
+    "private_only": ["manuscript paths", "excerpts", "raw prompts", "raw outputs", "blinded pair contents", "judgments", "condition key", "paper-owner review package"]
+  }
+}

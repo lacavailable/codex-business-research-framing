@@ -2,6 +2,10 @@
 
 Use this playbook for operating systems, service systems, supply chains, and marketplace operations.
 
+## Narrative sequence
+
+Build visible framing as: operational setting → decision maker → supplied choices and timing → uncertainty or friction → response mechanism → coordination problem → operational consequence → research question. Omit an unsupplied step rather than filling it with a familiar fact or generic trade-off.
+
 ## Capacity and resource allocation
 
 Name the scarce resource, unit, planning horizon, and owner. Distinguish installed capacity, scheduled capacity, and realized availability. Explain whether unused capacity is perishable and whether allocation decisions are reversible.
