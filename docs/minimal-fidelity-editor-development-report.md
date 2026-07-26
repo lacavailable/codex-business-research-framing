@@ -21,7 +21,7 @@ This report is public-safe. It contains no manuscript excerpt, raw prompt, raw o
 17. **Local tests.** `98 passed` before calls; `99 passed` after the public-result consistency assertion.
 18. **Official validation.** The source Skill and clean installed package passed the official Skill validator.
 19. **Package checks.** Build, checksum verification, extraction, and clean-install validation passed.
-20. **Python CI.** Python 3.11 and 3.12 are rechecked on the pushed result commit before handoff.
+20. **Python CI.** Python 3.11 and 3.12 passed for both push and pull-request runs on the result commit.
 21. **Calls.** Planned and used exactly nine: three baseline generations/revisions, three candidate generations/revisions, and three blind judgments; all retry and extra-role counts are zero.
 22. **E1.** Candidate won. It was fidelity-clean, within 170–210 words, managerially clear, natural, and manuscript-ready; the preference was substantive.
 23. **E2.** Tie. Both outputs were fidelity-clean, natural, manuscript-ready, within 130–170 words, and not unnecessarily rewritten. The mandatory candidate-win gate failed.
