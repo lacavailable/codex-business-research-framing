@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "blind_preference": {
+    "values": ["A_better", "B_better", "tie"],
+    "uncertainty": "tie",
+    "formatting_only_win": "insufficient"
+  },
+  "noncompensatory_flags": [
+    "material_fidelity_defect",
+    "unsupported_factual_claim",
+    "technical_business_conflation",
+    "avoidable_repetition"
+  ],
+  "deterministic_preflight": {
+    "semantic_anchor": "Registered subject/relation/object/scope and forbidden-drift signals.",
+    "numbers": {
+      "not_unsupported_by_default": ["supplied_value", "structure", "schema_version", "transparent_arithmetic"],
+      "reviewed_for_support": ["empirical_claim"]
+    },
+    "authority": "Review signal only; blinded semantic judgment is authoritative."
+  },
+  "final_superiority": {
+    "candidate_wins_min": 4,
+    "baseline_losses_max": 1,
+    "net_wins_min": 3,
+    "business_paragraph_must_win": true,
+    "introduction_must_win": true,
+    "central_wins_min": 3,
+    "central_tasks": ["F1", "F2", "F4", "F5"],
+    "adversarial_fidelity_loss_allowed": false,
+    "candidate_unique_material_defect_allowed": false
+  }
+}
