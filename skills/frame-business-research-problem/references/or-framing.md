@@ -2,6 +2,12 @@
 
 Use this playbook for formulations, algorithms, bounds, decomposition, and computational decision support.
 
+## Narrative sequence
+
+Build visible framing as: operational decision → mathematical abstraction → computational obstacle → formulation, compiler, or algorithmic contribution → conditional operational pathway → evidence boundary. The operational decision and problem must be clear before technical machinery.
+
+Load [or-computational-contribution.md](or-computational-contribution.md) for runtime, gap, incumbent, certificate, formulation-strength, compiler, or solver claims.
+
 ## Formulation semantics
 
 Map every important decision variable to an actionable choice. Translate the objective with its units, horizon, and risk treatment. Describe the feasible region through operational rules, not merely equation names. Keep state, auxiliary, and linearization variables distinct from managerial decisions.
