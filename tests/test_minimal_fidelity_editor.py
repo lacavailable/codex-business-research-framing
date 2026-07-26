@@ -1,4 +1,5 @@
 import importlib.util
+import json
 from pathlib import Path
 
 
@@ -200,3 +201,22 @@ def test_checker_disclaims_semantic_equivalence():
 
 def test_typographic_apostrophe_counts_as_one_word():
     assert AUDITOR.count_words("The customer’s choice changes.") == 4
+
+
+def test_public_canary_result_is_candid_and_consistent():
+    result = json.loads(
+        (
+            ROOT
+            / "evals"
+            / "minimal-fidelity-editor-canary"
+            / "results.json"
+        ).read_text(encoding="utf-8")
+    )
+    assert result["authoritative_calls"]["used"] == 9
+    assert result["candidate_wins"] == 2
+    assert result["baseline_wins"] == 0
+    assert result["ties"] == 1
+    assert result["net_wins"] == 2
+    assert result["all_gates_passed"] is False
+    assert result["local_application_ready"] is False
+    assert result["protocol_deviation"]

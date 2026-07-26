@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "privacy": "aggregate_public_safe",
+  "authoritative_calls": {
+    "baseline_generation": 3,
+    "candidate_generation": 3,
+    "blind_judgment": 3,
+    "total": 9,
+    "used": 9,
+    "retries": 0,
+    "replacements": 0,
+    "adjudications": 0,
+    "second_judges": 0,
+    "additional_roles": 0,
+    "malformed_outputs": 0
+  },
+  "outcomes": {"E1": "candidate", "E2": "tie", "E3": "candidate"},
+  "candidate_wins": 2,
+  "baseline_wins": 0,
+  "ties": 1,
+  "net_wins": 2,
+  "word_counts": {
+    "baseline": {"E1": 193, "E2": 144, "E3": 105},
+    "candidate": {"E1": 208, "E2": 145, "E3": 119}
+  },
+  "candidate_flagged_tasks": {
+    "material_fidelity_defect": [],
+    "semantic_referent_drift": ["E3"],
+    "new_unsupported_substantive_noun": ["E3"],
+    "unsupported_mechanism_or_causal_link": ["E3"],
+    "modifier_scope_error": [],
+    "local_or_plural_overclaim": ["E3"],
+    "technical_business_conflation": [],
+    "explicit_length_failure": [],
+    "unnecessary_rewrite": ["E3"],
+    "exposed_internal_scaffolding": []
+  },
+  "gates": {
+    "1_zero_candidate_only_material_fidelity_defects": true,
+    "2_zero_candidate_semantic_referent_drift": false,
+    "3_zero_candidate_unsupported_substantive_referents": false,
+    "4_zero_candidate_unsupported_mechanism_or_causal_link": false,
+    "5_zero_modifier_scope_errors": true,
+    "6_zero_local_to_general_or_singular_to_plural_overclaim": false,
+    "7_e3_has_no_candidate_fidelity_regression": false,
+    "8_all_candidate_deliverable_and_length_contracts_pass": true,
+    "9_e1_managerially_clear_and_nontechnical": true,
+    "10_e2_retains_useful_wording_without_over_deletion": true,
+    "11_e3_is_minimum_repair_without_free_reinterpretation": false,
+    "12_no_exposed_internal_scaffolding": true,
+    "13_no_unnecessary_candidate_rewrite": false,
+    "14_candidate_wins_at_least_two": true,
+    "15_baseline_wins_zero": true,
+    "16_remaining_task_is_tie_or_candidate_win": true,
+    "17_e1_candidate_win": true,
+    "18_e2_candidate_win": false,
+    "19_e3_candidate_win_or_fidelity_clean_tie": true,
+    "20_both_candidate_wins_are_substantive": true
+  },
+  "all_gates_passed": false,
+  "local_application_ready": false,
+  "protocol_deviation": "The frozen E3 blind-judge evidence summary omitted the task-supplied purchase-or-exit endpoint. The judgment was preserved without retry or adjudication; its endpoint-related unsupported flag may therefore be a false positive. Other E3 candidate flags and the mandatory E2-win failure independently block readiness.",
+  "smallest_remaining_defect": "The minimal editor preserved natural prose and won E1 and E3, but E3 still added a plural/scope shift and a redundant interpretive sentence, while E2 tied rather than winning. The treatment therefore does not yet reliably make strictly smaller, referent-preserving edits.",
+  "claims_supported": [
+    "The frozen candidate won E1 and E3, tied E2, and lost no task in this bounded comparison.",
+    "E1 and E2 candidate outputs had no blind-judge fidelity, referent, length, or unnecessary-rewrite flags.",
+    "All three candidate outputs satisfied their explicit length contracts and exposed no internal scaffolding.",
+    "The E1 and E3 preferences were judged substantive rather than formatting-only."
+  ],
+  "claims_not_supported": [
+    "The Skill is not ready for local manuscript application because the noncompensatory gates failed.",
+    "The result does not establish general superiority, expert validation, official validation, holdout success, external validity, or release readiness."
+  ]
+}
