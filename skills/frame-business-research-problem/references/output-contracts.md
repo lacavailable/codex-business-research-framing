@@ -2,6 +2,8 @@
 
 Use the shared envelope in [business-brief-schema.md](business-brief-schema.md) only when the user requests machine-readable or complete structured output. For ordinary prose, return the requested usable deliverable first. New structured work uses version `2.0`; version `1.0` briefs retain the original contracts listed at the end.
 
+For lightweight manuscript prose, choose `authoring` or `repair` and follow [sentence-plan-contract.md](sentence-plan-contract.md). Keep its anchor, abstraction, and sentence-plan records invisible unless the user asks for an audit. A supplied word range or maximum is a hard contract; otherwise use an adaptive soft limit.
+
 ## Version 2.0 contracts
 
 ### `create`
@@ -54,6 +56,8 @@ Preserve these keys for v1 briefs:
 ## Presentation order
 
 For ordinary Markdown, put the requested usable deliverable first. Add only a material fidelity warning, essential evidence gap, or principal boundary that the reader needs.
+
+In repair mode, return the repaired prose first. Disclose material repairs separately only when requested or when the original contained a material fidelity defect that the user could otherwise miss.
 
 For an explicitly requested full audit, use this order:
 

@@ -18,12 +18,15 @@ Choose the requested deliverable before choosing depth.
 ## Lightweight writing path
 
 1. Build the invisible clause-level anchors defined in [semantic-anchor-contract.md](references/semantic-anchor-contract.md).
-2. Draft only from those anchors.
-3. Preserve each anchor's subject, relation, object, timing, scope, and provenance.
-4. Establish the business problem before any technical contribution.
-5. Trace every visible sentence back to at least one anchor, then delete unsupported glue and repeated conclusions.
+2. For business-facing prose, map admitted anchors through [managerial-abstraction.md](references/managerial-abstraction.md). Use no abstraction stronger than its anchors.
+3. Build the compact [sentence-plan contract](references/sentence-plan-contract.md), then render from the plan.
+4. Preserve each anchor's subject, relation, object, timing, scope, provenance, modifier attachment, and causal strength.
+5. Establish the business problem before any technical contribution.
+6. Trace every visible factual or mechanistic clause to its anchors and abstraction, then delete unsupported glue, avoidable technical detail, and repeated conclusions.
 
 Never use `not_supplied` material to make a story more vivid. Do not turn a formulation property, integer-solution validity, solver result, proof, or compiler into the managerial research question.
+
+Choose `authoring` for new prose and `repair` for an existing draft. In repair mode, preserve correct natural wording and make only necessary fidelity, evidence, scope, organization, length, or clear prose repairs. When a user gives an exact range or maximum, treat it as hard and run the deterministic word-count check after one internal expand-or-compress pass.
 
 ## Deep-audit path
 
@@ -42,6 +45,7 @@ Never use `not_supplied` material to make a story more vivid. Do not turn a form
 - Load [introduction-architecture.md](references/introduction-architecture.md) only for introduction-focused work.
 - Load [managerial-implications.md](references/managerial-implications.md) only for implication-focused work.
 - Load [or-computational-contribution.md](references/or-computational-contribution.md) for formulations, algorithms, bounds, certificates, compilers, or solver results.
+- Consult [managerial-abstraction-examples.md](references/managerial-abstraction-examples.md) only when a fragile abstraction, anchor merge, repair, or length decision needs an example.
 - Consult [rule-registry.yaml](references/rule-registry.yaml) only when applying a literature-derived rule; use [source-to-rule-matrix.md](references/source-to-rule-matrix.md) only when traceability is requested.
 - Use [evaluation-rubric.md](references/evaluation-rubric.md) only to evaluate an output.
 

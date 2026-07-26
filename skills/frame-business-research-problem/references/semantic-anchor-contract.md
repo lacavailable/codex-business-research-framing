@@ -18,6 +18,10 @@ Use `explicitly_supplied` for directly stated propositions and `logically_implie
 
 Every visible factual or mechanistic clause must trace to an admitted anchor. A clause with `not_supplied` provenance may appear only as an explicit missing input, conditional application, or boundary; it cannot supply narrative glue.
 
+Before merging anchors into one visible sentence, verify identical or explicitly related subjects, compatible timing and information, compatible scope, distinct relation objects, preserved modifier attachment, and equal causal strength. Record uncertain compatibility as false and use separate sentences.
+
+For business-facing prose, an admitted anchor may be rendered through an abstraction defined in [managerial-abstraction.md](managerial-abstraction.md). The abstraction must remain traceable to the complete anchor proposition and may not strengthen its causal or evidence status.
+
 ## Verification rule
 
 Check the complete proposition, not keyword overlap:
@@ -28,5 +32,7 @@ Check the complete proposition, not keyword overlap:
 4. Did one case become repeated or general evidence?
 5. Did possibility become demonstration or causation?
 6. Did a model result become an empirical or managerial outcome?
+7. Did a modifier attach to a different relation object after sentence aggregation?
+8. Did neutral allocation or compatibility language become scarcity, competition, urgency, or a trade-off?
 
 The deterministic preflight script can flag registered phrases, scopes, numbers, and technical-question terms. It is a review signal, not authoritative semantic validation.

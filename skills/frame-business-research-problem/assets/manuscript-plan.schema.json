@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/frame-business-research-problem/manuscript-plan.schema.json",
+  "title": "Lightweight Manuscript Plan",
+  "type": "object",
+  "required": ["mode", "deliverable", "length_contract", "anchors", "abstractions", "sentence_plan", "numbers", "draft"],
+  "additionalProperties": false,
+  "properties": {
+    "mode": {"enum": ["authoring", "repair"]},
+    "deliverable": {"enum": ["business_problem", "introduction", "research_question", "contribution", "managerial_implication", "model_setting", "audit"]},
+    "length_contract": {
+      "type": "object",
+      "required": ["kind"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"enum": ["range", "maximum", "soft"]},
+        "min_words": {"type": "integer", "minimum": 1},
+        "max_words": {"type": "integer", "minimum": 1},
+        "target_words": {"type": "integer", "minimum": 1}
+      }
+    },
+    "anchors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_id", "subject", "relation", "object", "timing", "scope", "provenance", "allowed_paraphrases", "forbidden_drift"],
+        "properties": {
+          "source_id": {"type": "string", "minLength": 1},
+          "subject": {"type": "string", "minLength": 1},
+          "relation": {"type": "string", "minLength": 1},
+          "object": {"type": "string", "minLength": 1},
+          "timing": {"type": "string", "minLength": 1},
+          "scope": {"type": "string", "minLength": 1},
+          "provenance": {"enum": ["explicitly_supplied", "logically_implied", "not_supplied", "contradicted"]},
+          "allowed_paraphrases": {"type": "array", "items": {"type": "string"}},
+          "forbidden_drift": {"type": "array", "items": {"type": "string"}},
+          "required_any": {"type": "array", "items": {"type": "string"}},
+          "forbidden_any": {"type": "array", "items": {"type": "string"}},
+          "plural_markers": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "abstractions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["abstraction_id", "anchor_ids", "business_function", "managerial_subject", "managerial_decision", "managerial_complication", "allowed_consequence", "causal_strength", "scope", "provenance", "forbidden_implications", "technical_terms_to_suppress", "technical_terms_that_must_remain"],
+        "properties": {
+          "abstraction_id": {"type": "string", "minLength": 1},
+          "anchor_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "business_function": {"enum": ["coordination", "compatibility", "feasibility", "anticipation", "sequencing", "heterogeneity", "indirect_response", "resource_coupling", "information_limitation", "strategic_response", "governance", "implementation_boundary", "evidence_boundary"]},
+          "managerial_subject": {"type": "string", "minLength": 1},
+          "managerial_decision": {"type": "string", "minLength": 1},
+          "managerial_complication": {"type": "string", "minLength": 1},
+          "allowed_consequence": {"type": "string"},
+          "causal_strength": {"enum": ["descriptive", "conditional", "model_implied", "explicit_causal"]},
+          "scope": {"type": "string", "minLength": 1},
+          "provenance": {"enum": ["explicitly_supplied", "logically_implied", "not_supplied", "contradicted"]},
+          "forbidden_implications": {"type": "array", "items": {"type": "string"}},
+          "technical_terms_to_suppress": {"type": "array", "items": {"type": "string"}},
+          "technical_terms_that_must_remain": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "sentence_plan": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["sentence_id", "sentence_function", "anchor_ids", "required_subject", "required_objects", "timing", "scope", "causal_strength", "introduces_research_question", "approximate_word_budget", "prohibited_terminology", "may_merge"],
+        "properties": {
+          "sentence_id": {"type": "string", "minLength": 1},
+          "sentence_function": {"type": "string", "minLength": 1},
+          "anchor_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "abstraction_id": {"type": ["string", "null"]},
+          "required_subject": {"type": "string", "minLength": 1},
+          "required_objects": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "timing": {"type": "string", "minLength": 1},
+          "scope": {"type": "string", "minLength": 1},
+          "causal_strength": {"enum": ["descriptive", "conditional", "model_implied", "explicit_causal"]},
+          "introduces_research_question": {"type": "boolean"},
+          "approximate_word_budget": {"type": "integer", "minimum": 1},
+          "prohibited_terminology": {"type": "array", "items": {"type": "string"}},
+          "may_merge": {"type": "boolean"},
+          "merge_compatibility": {
+            "type": "object",
+            "required": ["subjects", "timing", "scope", "objects", "modifier_scope", "causal_strength"],
+            "properties": {
+              "subjects": {"type": "boolean"},
+              "timing": {"type": "boolean"},
+              "scope": {"type": "boolean"},
+              "objects": {"type": "boolean"},
+              "modifier_scope": {"type": "boolean"},
+              "causal_strength": {"type": "boolean"}
+            }
+          },
+          "required_any": {"type": "array", "items": {"type": "string"}},
+          "forbidden_any": {"type": "array", "items": {"type": "string"}},
+          "retained_clause_ids": {"type": "array", "items": {"type": "string"}},
+          "changed_clause_ids": {"type": "array", "items": {"type": "string"}},
+          "repair_reasons": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "managerial_pathway": {
+      "type": "object",
+      "required": ["user", "conditions", "decision", "intermediate_consequence", "unestablished_final_outcome", "links"],
+      "properties": {
+        "user": {"type": "string", "minLength": 1},
+        "conditions": {"type": "string", "minLength": 1},
+        "decision": {"type": "string", "minLength": 1},
+        "intermediate_consequence": {"type": "string", "minLength": 1},
+        "unestablished_final_outcome": {"type": "string", "minLength": 1},
+        "links": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["from", "to", "support"],
+            "properties": {
+              "from": {"type": "string"},
+              "to": {"type": "string"},
+              "support": {"enum": ["model_implied", "logically_plausible", "requires_operational_evidence", "requires_empirical_evidence", "outside_current_study"]}
+            }
+          }
+        }
+      }
+    },
+    "numbers": {"type": "array"},
+    "draft": {"type": "string"}
+  }
+}
