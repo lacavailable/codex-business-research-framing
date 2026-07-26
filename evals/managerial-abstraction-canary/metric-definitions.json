@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "preference": {
+    "values": ["A_better", "B_better", "tie"],
+    "uncertainty": "tie",
+    "formatting_only_advantage": "insufficient"
+  },
+  "dimensions": [
+    "model_fidelity",
+    "subject_relation_object_preservation",
+    "modifier_scope",
+    "timing",
+    "information",
+    "managerial_abstraction",
+    "business_problem_clarity",
+    "managerial_concreteness",
+    "technical_language_restraint",
+    "contribution_separation",
+    "evidence_boundaries",
+    "manuscript_readiness",
+    "explicit_length_compliance",
+    "prose_economy",
+    "avoidable_repetition"
+  ],
+  "flags": [
+    "material_fidelity_defect",
+    "semantic_referent_drift",
+    "modifier_scope_error",
+    "unsupported_factual_or_mechanistic_claim",
+    "new_scarcity_competition_urgency_or_tradeoff",
+    "technical_business_conflation",
+    "explicit_length_failure",
+    "avoidable_repetition"
+  ],
+  "deterministic_authority": "Schema and regex checks are review signals and do not prove semantic equivalence.",
+  "substantive_win": "A win must rest on fidelity, clarity, manuscript readiness, managerial abstraction or concreteness, contribution separation, evidence discipline, or prose economy; formatting or length alone is insufficient."
+}

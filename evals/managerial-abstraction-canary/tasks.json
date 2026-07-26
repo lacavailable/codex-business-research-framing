@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "freshness": "N1-N6 use new requests and are distinct from D1-D4, F1-F6, and their exact wording.",
+  "tasks": [
+    {
+      "id": "N1",
+      "family": "direct_business_problem_authoring",
+      "description": "Fresh manuscript-grounded business-problem paragraph with fragile modifier attachment and a hard word range."
+    },
+    {
+      "id": "N2",
+      "family": "direct_business_problem_authoring",
+      "description": "Fresh manuscript-grounded problem statement requiring technical behavior to be abstracted as a managerial coordination problem."
+    },
+    {
+      "id": "N3",
+      "family": "business_problem_repair",
+      "description": "Both conditions revise the same natural but imperfect business-problem draft with timing, scope, and evidence defects."
+    },
+    {
+      "id": "N4",
+      "family": "contribution",
+      "description": "Fresh contribution paragraph separating literal exactness, node-local relaxation strength, and coefficient compilation."
+    },
+    {
+      "id": "N5",
+      "family": "managerial_interpretation",
+      "description": "Fresh bounded usefulness pathway from model-supported structure to a decision-process implication and unestablished endpoint."
+    },
+    {
+      "id": "N6",
+      "family": "adversarial_fidelity",
+      "description": "Fresh audit-and-repair task containing wrong actor, timing, query scope, model scope, compiler meaning, and value claims."
+    }
+  ]
+}

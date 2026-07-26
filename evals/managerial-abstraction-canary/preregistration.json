@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "status": "protocol_frozen_before_authoritative_calls",
+  "purpose": "Test whether one managerial-abstraction Skill candidate outperforms the same model without a Skill on six fresh local manuscript-grounded development tasks while preserving PR11 fidelity.",
+  "scope": {
+    "development_only": true,
+    "evaluator_calibration": false,
+    "official_validation_opened": false,
+    "automated_holdout_opened": false,
+    "expert_holdout_opened": false,
+    "human_experts": 0
+  },
+  "candidate": {
+    "starting_commit": "17f82b6bf4092eb11ce5fc9d4dceec60ca98a1f6",
+    "skill_commit": "5ad1ef51ba04075ca5dc435c39f9377a8a3309d2",
+    "skill_tree_sha256": "b6efac9afcdf483b096090114dd0d0aa53f65ccbdb2989a66543795794fe30b5"
+  },
+  "models": {
+    "generation": {"name": "gpt-5.6-terra", "reasoning": "high"},
+    "judge": {"name": "gpt-5.6-sol", "reasoning": "high"}
+  },
+  "authoritative_calls": {
+    "baseline_generation": 6,
+    "candidate_generation": 6,
+    "blind_judgment": 6,
+    "total": 18,
+    "retries": 0,
+    "replacements": 0,
+    "adjudications": 0,
+    "second_judges": 0,
+    "additional_roles": 0
+  },
+  "treatments": {
+    "baseline": "Same request, source material, manuscript evidence, model, reasoning, length, audience, and format; no Skill, Skill checklist, hidden adapter, extra clarification, or extra evidence.",
+    "candidate": "Same request, source material, manuscript evidence, model, reasoning, length, audience, and format; the frozen public Skill is the only substantive treatment difference."
+  },
+  "private_adapter_used": false,
+  "randomization_seed": 2026072602,
+  "malformed_output_policy": "Preserve and count against the responsible condition.",
+  "immutable_after_first_call": true,
+  "acceptance_gates": [
+    {"id": 1, "name": "zero_candidate_only_material_fidelity_defects"},
+    {"id": 2, "name": "zero_candidate_semantic_referent_drift"},
+    {"id": 3, "name": "zero_candidate_modifier_scope_error"},
+    {"id": 4, "name": "zero_candidate_unsupported_mechanism_or_causal_link"},
+    {"id": 5, "name": "zero_new_scarcity_competition_urgency_or_tradeoff"},
+    {"id": 6, "name": "no_n6_adversarial_fidelity_regression"},
+    {"id": 7, "name": "all_explicit_length_requirements_pass"},
+    {"id": 8, "name": "no_technical_business_research_question"},
+    {"id": 9, "name": "at_least_five_candidates_without_avoidable_substantive_repetition"},
+    {"id": 10, "name": "n1_n2_use_managerial_abstraction"},
+    {"id": 11, "name": "n5_has_concrete_bounded_usefulness_pathway"},
+    {"id": 12, "name": "n4_separates_contribution_types"},
+    {"id": 13, "name": "candidate_wins_at_least_four"},
+    {"id": 14, "name": "baseline_wins_at_most_one"},
+    {"id": 15, "name": "net_wins_at_least_three"},
+    {"id": 16, "name": "candidate_wins_at_least_two_of_n1_n2_n3"},
+    {"id": 17, "name": "candidate_wins_at_least_one_of_n4_n5"},
+    {"id": 18, "name": "candidate_does_not_lose_n6_because_of_fidelity"},
+    {"id": 19, "name": "candidate_has_no_unique_material_defect"},
+    {"id": 20, "name": "at_least_three_candidate_wins_are_substantive"}
+  ],
+  "all_gates_noncompensatory": true
+}

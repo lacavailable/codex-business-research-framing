@@ -7,44 +7,52 @@ description: Frame, diagnose, compare, map, audit, or rewrite Operations Managem
 
 Preserve research meaning before improving narrative appeal. Treat every plausible story as a candidate, not proof of fit.
 
-## Execute in order
+## Route first
+
+Choose the requested deliverable before choosing depth.
+
+- For a manuscript paragraph, introduction opening, business-problem statement, research question, contribution paragraph, or concise implication, use the lightweight path in [manuscript-writing-kernel.md](references/manuscript-writing-kernel.md). Do not load the full framework merely to write short prose.
+- For diagnosis, scenario comparison, model mapping, assumption audit, full manuscript audit, or a requested structured record, use the deep-audit path below.
+- Use `full-audit` only when explicitly requested. Otherwise return the smallest complete deliverable and put usable prose first.
+
+## Lightweight writing path
+
+1. Build the invisible clause-level anchors defined in [semantic-anchor-contract.md](references/semantic-anchor-contract.md).
+2. For business-facing prose, map admitted anchors through [managerial-abstraction.md](references/managerial-abstraction.md). Use no abstraction stronger than its anchors.
+3. Build the compact [sentence-plan contract](references/sentence-plan-contract.md), then render from the plan.
+4. Preserve each anchor's subject, relation, object, timing, scope, provenance, modifier attachment, and causal strength.
+5. Establish the business problem before any technical contribution.
+6. Trace every visible factual or mechanistic clause to its anchors and abstraction, then delete unsupported glue, avoidable technical detail, and repeated conclusions.
+
+Never use `not_supplied` material to make a story more vivid. Do not turn a formulation property, integer-solution validity, solver result, proof, or compiler into the managerial research question.
+
+Choose `authoring` for new prose and `repair` for an existing draft. In repair mode, preserve correct natural wording and make only necessary fidelity, evidence, scope, organization, length, or clear prose repairs. When a user gives an exact range or maximum, treat it as hard and run the deterministic word-count check after one internal expand-or-compress pass.
+
+## Deep-audit path
 
 1. Select one mode: `create`, `diagnose`, `rewrite`, `compare-scenarios`, `map-model-to-business`, `audit-assumptions`, `draft-introduction`, or `draft-managerial-implications`.
 2. Classify readiness with [input-readiness.md](references/input-readiness.md). Record missing information; never invent it.
 3. Freeze objective, decisions, states, parameters, uncertainty, observations, constraints, timing, mechanism, outcomes, and derived quantities.
-4. Complete the unchanged DFC-12 and all six gates using [framework.md](references/framework.md).
-5. Set `ineligible` if any gate fails. Set `not_assessed` if any gate is unknown or unassessed. Continue to later layers only when every gate passes.
-6. Map every supplied model using [model-to-reality-mapping.md](references/model-to-reality-mapping.md).
-7. Apply managerial framing from [literature-grounded-framing.md](references/literature-grounded-framing.md) only after fidelity is eligible.
-8. Apply [scholarly-positioning.md](references/scholarly-positioning.md) when the mode concerns a paper, research question, introduction, or contribution.
-9. Apply the domain playbook: [om-framing.md](references/om-framing.md), [is-framing.md](references/is-framing.md), or [or-framing.md](references/or-framing.md). Load multiple playbooks for cross-domain work.
-10. Label claims with [evidence-and-attribution.md](references/evidence-and-attribution.md). Do not invent company, market, performance, causal, or prevalence facts.
-11. Produce the selected contract from [output-contracts.md](references/output-contracts.md) in the versioned [business-brief-schema.md](references/business-brief-schema.md).
-12. Check [anti-patterns.md](references/anti-patterns.md), audit boundaries, and state the primary remaining weakness.
+4. Complete the unchanged DFC-12 and all six gates using [framework.md](references/framework.md). Set `ineligible` if any gate fails and `not_assessed` if a material gate is unknown.
+5. Map the model with [model-to-reality-mapping.md](references/model-to-reality-mapping.md), then apply [literature-grounded-framing.md](references/literature-grounded-framing.md) and [scholarly-positioning.md](references/scholarly-positioning.md) only after fidelity is eligible and the requested deliverable needs them.
+6. For setting development, classify candidates with [setting-construction.md](references/setting-construction.md). Show only the strongest eligible interpretation unless comparison is requested.
+7. Route contribution type with [contribution-types.md](references/contribution-types.md). Apply [om-framing.md](references/om-framing.md), [is-framing.md](references/is-framing.md), or [or-framing.md](references/or-framing.md) as needed.
+8. Label claims with [evidence-and-attribution.md](references/evidence-and-attribution.md). For managerial or social value, require the chain in [managerial-value-pathway.md](references/managerial-value-pathway.md).
+9. Render the selected [output contract](references/output-contracts.md), check [anti-patterns.md](references/anti-patterns.md), and state the primary remaining weakness.
 
-## Load specialized execution references
+## Specialized routes
 
-- Load [introduction-architecture.md](references/introduction-architecture.md) only for `draft-introduction` or an introduction-focused rewrite.
-- Load [managerial-implications.md](references/managerial-implications.md) only for `draft-managerial-implications` or implication-focused diagnosis/rewrite.
-- Consult the canonical [rule-registry.yaml](references/rule-registry.yaml) when applying a literature-derived rule; use the generated [source-to-rule-matrix.md](references/source-to-rule-matrix.md) when traceability is requested.
-- Use [evaluation-rubric.md](references/evaluation-rubric.md) only to evaluate an output; preserve raw scores and apply layer minima and hard-failure policy separately.
+- Load [introduction-architecture.md](references/introduction-architecture.md) only for introduction-focused work.
+- Load [managerial-implications.md](references/managerial-implications.md) only for implication-focused work.
+- Load [or-computational-contribution.md](references/or-computational-contribution.md) for formulations, algorithms, bounds, certificates, compilers, or solver results.
+- Consult [managerial-abstraction-examples.md](references/managerial-abstraction-examples.md) only when a fragile abstraction, anchor merge, repair, or length decision needs an example.
+- Consult [rule-registry.yaml](references/rule-registry.yaml) only when applying a literature-derived rule; use [source-to-rule-matrix.md](references/source-to-rule-matrix.md) only when traceability is requested.
+- Use [evaluation-rubric.md](references/evaluation-rubric.md) only to evaluate an output.
 
-## Enforce noncompensation
+## Noncompensation and validation
 
-Do not let managerial appeal, scholarly novelty, evidence volume, or polished prose compensate for a fidelity failure. Do not rank an ineligible scenario. Rank eligible scenarios in this order:
+Managerial appeal, novelty, evidence volume, and polished prose never compensate for a fidelity failure. Rank only eligible settings, in this order: model fit, managerial significance, structural tension, evidence plausibility, contribution potential, boundary transparency.
 
-1. model fit;
-2. managerial significance;
-3. structural tension;
-4. evidence plausibility;
-5. scholarly contribution potential;
-6. boundary transparency.
+Produce a complete [BusinessBrief 1.0 or 2.0](references/business-brief-schema.md) record only when machine-readable or full structured output is explicitly requested. Preserve the schemas and run `python scripts/validate_brief.py BRIEF.json`.
 
-## Use bundled assets and validation
-
-- Start user intake from [research-framing-input-template.md](assets/research-framing-input-template.md) or [research-framing-input-template.json](assets/research-framing-input-template.json).
-- Use [business-brief-template.md](assets/business-brief-template.md) for readable output.
-- Use [model-mapping-template.md](assets/model-mapping-template.md), [scenario-comparison-template.md](assets/scenario-comparison-template.md), or [manuscript-sections-template.md](assets/manuscript-sections-template.md) only for the corresponding mode.
-- Run `python scripts/validate_brief.py BRIEF.json` for deterministic BusinessBrief 1.0 or 2.0 validation.
-
-Keep examples synthetic unless the user supplies verifiable evidence. Mark interpretive inferences. Preserve the model's timing, feasible set, mechanism, information, and objective. State what the analysis does not establish.
+Keep examples synthetic unless the user supplies verifiable evidence. Preserve timing, feasible set, mechanism, information, objective, singular/plural scope, and relation referents. State what the analysis does not establish.
