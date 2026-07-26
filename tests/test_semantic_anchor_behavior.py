@@ -164,16 +164,17 @@ def test_businessbrief_and_agent_metadata_are_unchanged_from_main():
 
     expected = {
         SKILL / "scripts" / "validate_brief.py": (
-            "f70ea4a143554ac1988d0c2c9fe47015cf536ff5db2bc3b1d06d38692f09a63e"
+            "e238906e3a1861a75327348194f52898482ec0d59d3d311daa6f7f3b356eaecc"
         ),
         SKILL / "agents" / "openai.yaml": (
-            "328b01e677e136412eefc54de4b3d802bcc83b75cb499a7a774a494563faf1f3"
+            "3d747031fadb49b13236da80f16b6de40f1b342d61116b8fbaac443b113ef213"
         ),
         SKILL / "references" / "framework.md": (
-            "8691d2e420918d72eef48e4c519c78db966316f35afd016479c9c6943c93128c"
+            "63d079950578a58c8dfbc3adf1c1e1cd36d4dac44fd03b382be1749580f3b2ae"
         ),
     }
     actual = {
-        path: hashlib.sha256(path.read_bytes()).hexdigest() for path in expected
+        path: hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+        for path in expected
     }
     assert actual == expected
